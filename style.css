@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #ff8b8b;
+    padding: 12px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    position: relative;
+}
+
+.nav-icon {
+    width: 28px;
+    cursor: pointer;
+    position: static;
+    transform: none;
+}
+
+.nav-center {
+    display: flex;
+    gap: 70px;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 18px;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    width: 100%;
+    height: 580px;
+}
+
+.hero-left {
+    width: 50%;
+    padding: 100px 90px;
+    background: linear-gradient(to right, #fff7b1, #ffc3d1);
+}
+
+.hero-left h1 {
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 30px;
+}
+
+.hero-left p {
+    font-size: 16px;
+    line-height: 1.6;
+    width: 70%;
+    margin-bottom: 40px;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: #ff8b8b;
+    color: black;
+    border: none;
+    padding: 12px 40px;
+    cursor: pointer;
+    font-size: 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.cta-btn:hover {
+    background: #ff6b6b;
+}
+
+.hero-right {
+    width: 50%;
+}
+
+.hero-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* In your style.css */
+.gradient-section {
+    background: linear-gradient(to right, #fff7b1, #ffc3d1);
+    padding: 60px 40px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.gradient-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.image-stack {
+    flex: 0.7;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.stacked-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stacked-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.main-image {
+    flex:1;
+    height: 420px;
+    border-radius: 10px;
+   
+}
+
+.main-image img {
+    width: 80%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .gradient-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .image-stack {
+        width: 100%;
+        flex-direction: row;
+    }
+    
+    .main-image,
+    .gradient-content {
+        width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .gradient-section {
+        padding: 40px 20px;
+    }
+    
+    .image-stack {
+        flex-direction: column;
+    }
+    
+    .gradient-content h2 {
+        font-size: 36px;
+    }
+}
+
+
+.gradient-content {
+    background-color: #ff6b6b;
+    padding: 40px 40px;
+    border-radius: 10px;
+    width: 440px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: black;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.small-text {
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.gradient-content h2 {
+    font-size: 42px;
+    line-height: 1.1;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+/* CLICK LINK */
+.click-link {
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.arrow-icon {
+    font-size: 20px;
+}
